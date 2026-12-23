@@ -10,18 +10,18 @@ window.QUEST_CONTENT = {
     reform: 'https://www.ipa.go.jp/shiken/minaoshi/index.html'
   },
   worlds: [
-    { id: 'ap-data', track: 'AP', title: 'データの迷宮', kicker: 'STAGE 01', icon: '🧮', description: '数・データベース・検索の仕組みを見抜く', color: '#3bd6c6' },
-    { id: 'ap-system', track: 'AP', title: 'システム要塞', kicker: 'STAGE 02', icon: '🏰', description: '可用性と信頼性を設計する', color: '#61a9ff' },
-    { id: 'ap-dev', track: 'AP', title: '開発ラボ', kicker: 'STAGE 03', icon: '🛠️', description: 'テスト・工程・運用を攻略する', color: '#aa8bff' },
-    { id: 'ap-business', track: 'AP', title: '戦略都市', kicker: 'STAGE 04', icon: '🏙️', description: '技術を事業の成果につなげる', color: '#f2b55d' },
-    { id: 'nw-ip', track: 'NW', title: 'IPの海', kicker: 'STAGE 05', icon: '🌐', description: 'アドレスとセグメントの境界を読む', color: '#55c8ff' },
-    { id: 'nw-protocol', track: 'NW', title: '通信航路', kicker: 'STAGE 06', icon: '📡', description: 'パケットが届くまでを追跡する', color: '#48dfb8' },
-    { id: 'nw-route', track: 'NW', title: '経路の森', kicker: 'STAGE 07', icon: '🧭', description: '経路選択とループ防止を理解する', color: '#8eafff' },
-    { id: 'nw-design', track: 'NW', title: '設計司令室', kicker: 'STAGE 08', icon: '🗺️', description: '性能・変換・障害調査に挑む', color: '#b493ff' },
-    { id: 'sc-crypto', track: 'SC', title: '暗号の城門', kicker: 'STAGE 09', icon: '🔐', description: '認証と暗号の役割を使い分ける', color: '#f3a778' },
-    { id: 'sc-web', track: 'SC', title: 'Web防衛線', kicker: 'STAGE 10', icon: '🛡️', description: '入力と出力に潜む攻撃を止める', color: '#ff7f9c' },
-    { id: 'sc-incident', track: 'SC', title: 'インシデント現場', kicker: 'STAGE 11', icon: '🚨', description: 'ログから事実を集めて封じ込める', color: '#ffab70' },
-    { id: 'sc-risk', track: 'SC', title: 'リスク評議会', kicker: 'STAGE 12', icon: '⚖️', description: '影響を見積もり守りを整える', color: '#d59aff' }
+    { id: 'ap-data', track: 'AP', title: 'データの迷宮', kicker: 'STAGE 01', icon: '01', description: '数・データベース・検索の仕組みを見抜く', color: '#3bd6c6' },
+    { id: 'ap-system', track: 'AP', title: 'システム要塞', kicker: 'STAGE 02', icon: '02', description: '可用性と信頼性を設計する', color: '#61a9ff' },
+    { id: 'ap-dev', track: 'AP', title: '開発ラボ', kicker: 'STAGE 03', icon: '03', description: 'テスト・工程・運用を攻略する', color: '#aa8bff' },
+    { id: 'ap-business', track: 'AP', title: '戦略都市', kicker: 'STAGE 04', icon: '04', description: '技術を事業の成果につなげる', color: '#f2b55d' },
+    { id: 'nw-ip', track: 'NW', title: 'IPの海', kicker: 'STAGE 05', icon: '05', description: 'アドレスとセグメントの境界を読む', color: '#55c8ff' },
+    { id: 'nw-protocol', track: 'NW', title: '通信航路', kicker: 'STAGE 06', icon: '06', description: 'パケットが届くまでを追跡する', color: '#48dfb8' },
+    { id: 'nw-route', track: 'NW', title: '経路の森', kicker: 'STAGE 07', icon: '07', description: '経路選択とループ防止を理解する', color: '#8eafff' },
+    { id: 'nw-design', track: 'NW', title: '設計司令室', kicker: 'STAGE 08', icon: '08', description: '性能・変換・障害調査に挑む', color: '#b493ff' },
+    { id: 'sc-crypto', track: 'SC', title: '暗号の城門', kicker: 'STAGE 09', icon: '09', description: '認証と暗号の役割を使い分ける', color: '#f3a778' },
+    { id: 'sc-web', track: 'SC', title: 'Web防衛線', kicker: 'STAGE 10', icon: '10', description: '入力と出力に潜む攻撃を止める', color: '#ff7f9c' },
+    { id: 'sc-incident', track: 'SC', title: 'インシデント現場', kicker: 'STAGE 11', icon: '11', description: 'ログから事実を集めて封じ込める', color: '#ffab70' },
+    { id: 'sc-risk', track: 'SC', title: 'リスク評議会', kicker: 'STAGE 12', icon: '12', description: '影響を見積もり守りを整える', color: '#d59aff' }
   ],
   questions: [
     {
